@@ -1,0 +1,2 @@
+# Mern_Practicals
+MERN STACK PRACTICALS 
